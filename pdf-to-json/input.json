@@ -1,0 +1,10 @@
+{
+  "sources": [
+    { "url": "https://example.com/invoice-2026-001.pdf" }
+  ],
+  "ocrMode": "auto",
+  "ocrLanguages": "eng+deu",
+  "extractTables": true,
+  "maxPages": 0,
+  "includePages": true
+}

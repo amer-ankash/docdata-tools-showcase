@@ -1,0 +1,10 @@
+First Name,Last Name,Email,Job Title,Company,Website,rowNumber,rejectReason,rejectDetail
+Dirk,Fischer,dirk.fischer@northwind.example,VP Sales,Northwind GmbH,northwind.example,4,title_not_matched,'VP Sales' matches no target title
+Eva,Wolf,Anna.Schmidt@northwind.example,CEO,Northwind GmbH,northwind.example,5,duplicate_email,anna.schmidt@northwind.example appeared earlier in the list
+,,info@contoso.example,Founder,Contoso,contoso.example,6,role_email,info@ is a shared mailbox
+Fritz,Bauer,fritz.bauer@contoso.example,Marketing Assistant,Contoso,contoso.example,7,excluded_title,'Marketing Assistant' matches excluded title 'Assistant'
+Gina,Koch,gina.koch@contoso,Co-Founder,Contoso,contoso.example,8,invalid_email,'gina.koch@contoso' is not a valid email address
+Ida,Roth,,CEO,Fabrikam,fabrikam.example,10,missing_email,No email address
+Jan,Vogel,jan.vogel@fabrikam.example,Software Engineer,Fabrikam,fabrikam.example,11,title_not_matched,'Software Engineer' matches no target title
+Lena,Hoffmann,lena.hoffmann@tailspin.example,Sr. Marketing Manager,Tailspin Toys,tailspin.example,13,title_not_matched,'Sr. Marketing Manager' matches no target title
+Mia,Schulz,support@tailspin.example,Customer Support,Tailspin Toys,tailspin.example,14,role_email,support@ is a shared mailbox

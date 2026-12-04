@@ -1,0 +1,36 @@
+[
+  {
+    "sourceUrl": "https://example.com/invoice-2026-001.pdf",
+    "fileType": "pdf",
+    "pageCount": 2,
+    "processedPages": 2,
+    "metadata": { "Title": "Invoice 2026-001" },
+    "fullText": "Rechnung 2026-001\nKunde: Muster GmbH, Berlin. Datum: 03.12.2026\nArtikel Menge Preis\nBeratung 2 150,00\nHosting 1 20,00\n\nVielen Dank für Ihren Auftrag. Zahlbar innerhalb von 14 Tagen.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "method": "text",
+        "ocrRun": false,
+        "text": "Rechnung 2026-001\nKunde: Muster GmbH, Berlin. Datum: 03.12.2026\nArtikel Menge Preis\nBeratung 2 150,00\nHosting 1 20,00",
+        "tables": [
+          {
+            "rows": [["Artikel", "Menge", "Preis"], ["Beratung", "2", "150,00"], ["Hosting", "1", "20,00"]],
+            "records": [
+              { "Artikel": "Beratung", "Menge": "2", "Preis": "150,00" },
+              { "Artikel": "Hosting", "Menge": "1", "Preis": "20,00" }
+            ]
+          }
+        ]
+      },
+      {
+        "pageNumber": 2,
+        "method": "ocr",
+        "ocrRun": true,
+        "text": "Vielen Dank für Ihren Auftrag. Zahlbar innerhalb von 14 Tagen.",
+        "tables": []
+      }
+    ],
+    "warnings": [],
+    "error": null
+  }
+]

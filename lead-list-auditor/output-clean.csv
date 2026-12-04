@@ -1,0 +1,6 @@
+First Name,Last Name,Email,Job Title,Company,Website,companyKey,matchedTitle
+Anna,Schmidt,anna.schmidt@northwind.example,CEO,Northwind GmbH,https://www.northwind.example,northwind.example,CEO
+Ben,Meyer,ben.meyer@northwind.example,Head of Marketing,Northwind GmbH,northwind.example,northwind.example,Head of Marketing
+Carla,Weber,carla.weber@northwind.example,Marketing Director,Northwind GmbH,northwind.example,northwind.example,Marketing Director
+Hans,Lang,hans.lang@gmail.com,Founder & CEO,Lang Consulting,,name:lang consulting,CEO
+Kai,Frank,kai.frank@fabrikam.example,Chief Executive Officer,Fabrikam,fabrikam.example,fabrikam.example,CEO

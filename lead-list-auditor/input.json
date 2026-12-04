@@ -1,0 +1,19 @@
+{
+  "csvFile": "https://example.com/input-leads.csv",
+  "targetJobTitles": [
+    "CEO",
+    "Founder",
+    "Head of Marketing",
+    "Marketing Director"
+  ],
+  "excludedJobTitles": [
+    "Assistant",
+    "Intern",
+    "Student"
+  ],
+  "titleMatchMode": "words",
+  "expandAbbreviations": true,
+  "maxContactsPerCompany": 3,
+  "excludeRoleEmails": true,
+  "excludeFreeEmailDomains": false
+}

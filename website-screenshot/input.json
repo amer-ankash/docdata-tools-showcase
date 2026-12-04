@@ -1,0 +1,10 @@
+{
+  "urls": ["https://example.com", "https://www.wikipedia.org"],
+  "devices": ["desktop", "mobile"],
+  "fullPage": true,
+  "format": "png",
+  "hideCookieBanners": true,
+  "waitUntil": "load",
+  "delayMs": 500,
+  "maxConcurrency": 2
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "url": "https://example.com",
+    "device": "desktop",
+    "format": "png",
+    "finalUrl": "https://example.com/",
+    "statusCode": 200,
+    "title": "Example Domain",
+    "viewport": { "width": 1920, "height": 1080 },
+    "truncated": false,
+    "fullyLoaded": true,
+    "key": "example-com-desktop.png",
+    "screenshotUrl": "https://api.apify.com/v2/key-value-stores/<store-id>/records/example-com-desktop.png",
+    "bytes": 48213,
+    "error": null
+  },
+  {
+    "url": "https://example.com",
+    "device": "mobile",
+    "format": "png",
+    "finalUrl": "https://example.com/",
+    "statusCode": 200,
+    "title": "Example Domain",
+    "viewport": { "width": 390, "height": 664 },
+    "truncated": false,
+    "fullyLoaded": true,
+    "key": "example-com-mobile.png",
+    "screenshotUrl": "https://api.apify.com/v2/key-value-stores/<store-id>/records/example-com-mobile.png",
+    "bytes": 61877,
+    "error": null
+  },
+  {
+    "url": "https://blocked.example",
+    "device": "desktop",
+    "format": "png",
+    "statusCode": 403,
+    "error": "HTTP 403: the site returned an error or block page (not charged)"
+  }
+]

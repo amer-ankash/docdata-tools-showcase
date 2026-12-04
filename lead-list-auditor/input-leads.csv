@@ -1,0 +1,15 @@
+First Name,Last Name,Email,Job Title,Company,Website
+Anna,Schmidt,anna.schmidt@northwind.example,CEO,Northwind GmbH,https://www.northwind.example
+Ben,Meyer,ben.meyer@northwind.example,Head of Marketing,Northwind GmbH,northwind.example
+Carla,Weber,carla.weber@northwind.example,Marketing Director,Northwind GmbH,northwind.example
+Dirk,Fischer,dirk.fischer@northwind.example,VP Sales,Northwind GmbH,northwind.example
+Eva,Wolf,Anna.Schmidt@northwind.example,CEO,Northwind GmbH,northwind.example
+,,info@contoso.example,Founder,Contoso,contoso.example
+Fritz,Bauer,fritz.bauer@contoso.example,Marketing Assistant,Contoso,contoso.example
+Gina,Koch,gina.koch@contoso,Co-Founder,Contoso,contoso.example
+Hans,Lang,hans.lang@gmail.com,Founder & CEO,Lang Consulting,
+Ida,Roth,,CEO,Fabrikam,fabrikam.example
+Jan,Vogel,jan.vogel@fabrikam.example,Software Engineer,Fabrikam,fabrikam.example
+Kai,Frank,kai.frank@fabrikam.example,Chief Executive Officer,Fabrikam,fabrikam.example
+Lena,Hoffmann,lena.hoffmann@tailspin.example,Sr. Marketing Manager,Tailspin Toys,tailspin.example
+Mia,Schulz,support@tailspin.example,Customer Support,Tailspin Toys,tailspin.example

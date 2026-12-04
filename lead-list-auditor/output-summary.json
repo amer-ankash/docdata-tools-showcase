@@ -1,0 +1,44 @@
+{
+  "totalRows": 14,
+  "cleanRows": 5,
+  "rejectedRows": 9,
+  "rejectedByReason": {
+    "missing_email": 1,
+    "invalid_email": 1,
+    "duplicate_email": 1,
+    "role_email": 2,
+    "excluded_title": 1,
+    "title_not_matched": 3
+  },
+  "uniqueCompaniesWithMatchingContact": 3,
+  "uniqueCompaniesInCleanList": 3,
+  "cleanContactsByTargetTitle": {
+    "CEO": 3,
+    "Head of Marketing": 1,
+    "Marketing Director": 1
+  },
+  "detectedColumns": {
+    "email": "Email",
+    "title": "Job Title",
+    "company": "Company",
+    "domain": "Website"
+  },
+  "settings": {
+    "targetJobTitles": [
+      "CEO",
+      "Founder",
+      "Head of Marketing",
+      "Marketing Director"
+    ],
+    "excludedJobTitles": [
+      "Assistant",
+      "Intern",
+      "Student"
+    ],
+    "titleMatchMode": "words",
+    "maxContactsPerCompany": 3,
+    "excludeRoleEmails": true,
+    "excludeFreeEmailDomains": false
+  },
+  "warnings": []
+}

@@ -1,5 +1,5 @@
 {
-  "csvFile": "https://example.com/input-leads.csv",
+  "csvFile": "https://raw.githubusercontent.com/amer-ankash/docdata-tools-showcase/main/lead-list-auditor/input-leads.csv",
   "targetJobTitles": [
     "CEO",
     "Founder",

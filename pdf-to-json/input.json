@@ -1,6 +1,6 @@
 {
   "sources": [
-    { "url": "https://example.com/invoice-2026-001.pdf" }
+    { "url": "https://raw.githubusercontent.com/amer-ankash/docdata-tools-showcase/main/pdf-to-json/invoice-2026-001.pdf" }
   ],
   "ocrMode": "auto",
   "ocrLanguages": "eng+deu",

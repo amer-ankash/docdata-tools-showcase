@@ -7,7 +7,7 @@ This repository contains **sample data only, no source code**. All people, compa
 | Tool | Input | Output |
 |---|---|---|
 | [CRM Lead List Auditor & Deduplicator](https://apify.com/docdata-tools/lead-list-auditor) | [`input.json`](lead-list-auditor/input.json), [`input-leads.csv`](lead-list-auditor/input-leads.csv) | [`output-clean.csv`](lead-list-auditor/output-clean.csv), [`output-rejected.csv`](lead-list-auditor/output-rejected.csv), [`output-summary.json`](lead-list-auditor/output-summary.json) |
-| [PDF & Image to Structured JSON (OCR + Tables)](https://apify.com/docdata-tools/pdf-to-json) | [`input.json`](pdf-to-json/input.json) | [`output.json`](pdf-to-json/output.json) |
+| [PDF & Image to Structured JSON (OCR + Tables)](https://apify.com/docdata-tools/pdf-to-json) | [`input.json`](pdf-to-json/input.json), [`invoice-2026-001.pdf`](pdf-to-json/invoice-2026-001.pdf) | [`output.json`](pdf-to-json/output.json) |
 | [Website Screenshot & PDF](https://apify.com/docdata-tools/website-screenshot) | [`input.json`](website-screenshot/input.json) | [`output.json`](website-screenshot/output.json) |
 
 ## CRM Lead List Auditor & Deduplicator

@@ -27,11 +27,11 @@ Every rejected row keeps its original columns plus `rowNumber`, `rejectReason` a
 
 ## PDF & Image to Structured JSON
 
-One dataset item per file. Page 1 is read from the PDF text layer and its table is returned both as `rows` and as key/value `records`. Page 2 is a scanned page, so it went through OCR (`method: "ocr"`). Billing follows the same split: text pages and OCR pages are separate events.
+One dataset item per file. Page 1 is read from the PDF text layer and its table is returned both as `rows` and as key/value `records`. Page 2 is a scanned page, so it went through OCR (`method: "ocr"`).
 
 ## Website Screenshot & PDF
 
-One dataset item per URL × device. The image or PDF is stored in the run's key-value store under `key`, with a direct `screenshotUrl`. Pages that return HTTP 400 or higher get an `error` and are not charged. The outputs in this folder are illustrative: byte sizes and store IDs differ per run.
+One dataset item per URL × device. The image or PDF is stored in the run's key-value store under `key`, with a direct `screenshotUrl`. Pages that return HTTP 400 or higher are still loaded and saved for inspection, and get an `error`. The outputs in this folder are illustrative: byte sizes and store IDs differ per run.
 
 ---
 

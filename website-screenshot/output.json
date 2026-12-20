@@ -34,6 +34,6 @@
     "device": "desktop",
     "format": "png",
     "statusCode": 403,
-    "error": "HTTP 403: the site returned an error or block page (not charged)"
+    "error": "HTTP 403: the site returned an error or block page"
   }
 ]
